@@ -24,6 +24,9 @@ How to:
    - Make a bridge between lower pin of R10 and the ground. For example, pin4 of SPI-flash (pins are marked Blue on the picture) 
 3. Make Power button working if you using keyboard as casual USB keyboard:
    - Make a bridge between pin "2" and pin "3" (marked Green on the picture)
-   - 
+
+
+Also you can use pin "2" (between Yellow and Green) as GPIO (GPIO4). For example, connect here lower pin of R10 (Power LED) and control power led on the Xx20/Xx30 or Tx10/Tx20/Tx30 series keyboards. QMK code modification required for it.
+
 <img width="1116" height="1179" alt="IMG_20261127_232023_1_1_1" src="https://github.com/user-attachments/assets/14f19677-1527-4812-8add-b23c57f7f790" />
 
