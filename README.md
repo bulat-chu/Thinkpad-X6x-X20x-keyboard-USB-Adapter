@@ -83,3 +83,7 @@ On Black PCB these pads are marked on the back side of the PCB.
 
 Depending on the laptop model, the `PWR SW` pad may have approximately 3.3 V present even when the adapter is connected and the button is not pressed.
 If required, you can replace the 0 Ω resistor next to the PWR SW pad with a resistor of a different value.
+
+### 5. Other connection features
+
+for [Black PCB](https://github.com/bulat-chu/Thinkpad-X6x-X20x-keyboard-USB-Adapter/tree/main/Scheme-PCB/Black)
