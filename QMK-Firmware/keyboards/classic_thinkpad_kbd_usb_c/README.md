@@ -62,10 +62,13 @@ A custom keyboard adapter based on the RP2040.
 # Copy the folder to keyboards/classic_thinkpad_kbd_usb_c inside the QMK repository
 cp -r classic_thinkpad_kbd_usb_c ~/qmk_firmware/keyboards/
 
-# Compile
+# Compile: Japanese (JIS) layout
 qmk compile -kb classic_thinkpad_kbd_usb_c -km default
 
-# Flash (RP2040 in BOOTSEL mode)
+# Compile: US ANSI layout (VIA enabled)
+qmk compile -kb classic_thinkpad_kbd_usb_c -km ansi
+
+# Flash (RP2040 in BOOTSEL mode), use -km ansi for US ANSI
 qmk flash -kb classic_thinkpad_kbd_usb_c -km default
 ```
 
