@@ -30,7 +30,7 @@
 
     "indicators": {
         "caps_lock": "GP9",
-        "on_state": 1
+        "on_state": 0
     },
 
     "ps2": {
