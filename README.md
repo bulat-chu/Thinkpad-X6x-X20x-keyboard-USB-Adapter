@@ -2,7 +2,7 @@
 
 This adapter is based on the RP2040 microcontroller and supports QMK firmware.
 
-Currently, only the JIS layout is supported.
+JIS and US ANSI layouts are supported.
 
 Available to purchase on [`tindie`](https://www.tindie.com/products/43186)
 
@@ -12,7 +12,9 @@ Available to purchase on [`tindie`](https://www.tindie.com/products/43186)
 
 [`Modified suspend.c file fot ThinkPad like wakeup by pressing only Fn or Power button`](https://github.com/bulat-chu/Thinkpad-X6x-X20x-keyboard-USB-Adapter/blob/main/QMK-Firmware/platforms/suspend.c)
 
-[`Default firmware`](https://github.com/bulat-chu/Thinkpad-X6x-X20x-keyboard-USB-Adapter/blob/main/QMK-Firmware/Default_Firmware_classic_thinkpad_kbd_usb_c_default.uf2)
+[`JIS firmware`](https://github.com/bulat-chu/Thinkpad-X6x-X20x-keyboard-USB-Adapter/blob/main/QMK-Firmware/classic_thinkpad_kbd_usb_c_jis.uf2)
+
+[`US ANSI firmware (VIA enabled)`](https://github.com/bulat-chu/Thinkpad-X6x-X20x-keyboard-USB-Adapter/blob/main/QMK-Firmware/classic_thinkpad_kbd_usb_c_ansi.uf2) and its [`VIA layout file`](https://github.com/bulat-chu/Thinkpad-X6x-X20x-keyboard-USB-Adapter/blob/main/VIA/US_ANSI_Thinkpad-via-layout.json)
 
 To create your own keyboard layout, edit the `keymap.c` file. The keyboard matrix (row/column mapping) is provided in the `table-*.txt` files.
 
