@@ -1,6 +1,15 @@
-This is a new revision of adapter.
+# PCB v2 (Black)
 
-Changes:
+Current revision of the adapter.
+
+| File | Contents |
+|------|----------|
+| `schematic.pdf` | Schematic (2026-10-27) |
+| `bom.xlsx` | Bill of materials |
+| `gerber.zip` | Gerber and drill files for PCB manufacturing |
+| `easyeda/` | EasyEDA Pro project |
+
+## Changes from [v1 (Green)](../v1-green)
 
 1. Added easier way to disable a MIC-MUTE-LED for Xx20/Xx30 or Tx10/Tx20/Tx30 series keyboard (desolder red on the picture).
 
@@ -12,12 +21,10 @@ Changes:
 
 4. Added dedicated USB pads
 
-5. Changed PR2040 debug pads to one sided instead of double sided.
+5. Changed RP2040 debug pads to one sided instead of double sided.
 
+## How to
 
-
-
-How to:
 1. Disable a MIC-MUTE-LED for Xx20/Xx30 or Tx10/Tx20/Tx30 series keyboard:
    - desolder Red on the picture
 2. Light up Power LED forever when power exists:
