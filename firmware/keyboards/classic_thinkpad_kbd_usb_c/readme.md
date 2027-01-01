@@ -20,7 +20,7 @@ Fn and Power are matrix row 8: `[8][0]` = Fn (GP28), `[8][1]` = Power (GP4).
 | `keymaps/jis`, `keymaps/ansi` | Key tables only |
 
 Custom keycodes are keyboard-level (`QK_KB_0`...), so they also work in VIA
-(the VIA file lists them under *Custom*).
+(the VIA files list them under *Custom*).
 
 ## Building
 
@@ -62,7 +62,7 @@ rm -rf keyboards/classic_thinkpad_kbd_usb_c
 # From firmware/keyboards/ of this repository
 cp -r classic_thinkpad_kbd_usb_c ~/qmk_firmware/keyboards/
 
-# Compile: Japanese (JIS) layout
+# Compile: Japanese (JIS) layout (VIA enabled)
 qmk compile -kb classic_thinkpad_kbd_usb_c -km jis
 
 # Compile: US ANSI layout (VIA enabled)
@@ -84,13 +84,17 @@ qmk compile -kb classic_thinkpad_kbd_usb_c -km ansi -e TARGET=Thinkpad-X6x-X20x-
 ``` Instead of `qmk flash` you can
 copy it to the `RPI-RP2` drive (see the main README).
 
-After flashing a new US ANSI firmware, load `firmware/via/US_ANSI_Thinkpad-via-layout.json`
-in VIA again (Settings → Show Design tab, then Design → Load). VIA key
-remaps are reset when the firmware layout changes.
+After flashing a new firmware, load the matching VIA file in VIA again
+(Settings → Show Design tab, then Design → Load):
+`firmware/via/JIS_Thinkpad-via-layout.json` or
+`firmware/via/US_ANSI_Thinkpad-via-layout.json`. VIA key remaps are reset
+when the firmware layout changes.
 
 Notes on VIA:
 
-- The VIA file uses `"vendorId": "0x0FEED"` on purpose. VIA refuses the
+- Both firmwares have the same USB ID, and VIA keeps one definition per ID:
+  loading the JIS file replaces the ANSI one and vice versa.
+- The VIA files use `"vendorId": "0x0FEED"` on purpose. VIA refuses the
   placeholder ID `0xFEED` by name, while `0x0FEED` is parsed as the same
   number, so the file still matches the firmware. Do not "fix" it to `0xFEED`.
 - VIA keeps the keymap in EEPROM and resets it only when the firmware build
