@@ -10,13 +10,15 @@ Available to purchase on [`tindie`](https://www.tindie.com/products/43186)
 **1. QMK firmware source and build files:**
 [`Link-to-folder`](https://github.com/bulat-chu/Thinkpad-X6x-X20x-keyboard-USB-Adapter/tree/main/QMK-Firmware/keyboards/classic_thinkpad_kbd_usb_c)
 
-[`Modified suspend.c file fot ThinkPad like wakeup by pressing only Fn or Power button`](https://github.com/bulat-chu/Thinkpad-X6x-X20x-keyboard-USB-Adapter/blob/main/QMK-Firmware/platforms/suspend.c)
+ThinkPad-like wakeup (only Fn or Power wake the computer) is built into the keyboard code; QMK itself does not need to be patched.
 
 [`JIS firmware`](https://github.com/bulat-chu/Thinkpad-X6x-X20x-keyboard-USB-Adapter/blob/main/QMK-Firmware/classic_thinkpad_kbd_usb_c_jis.uf2)
 
 [`US ANSI firmware (VIA enabled)`](https://github.com/bulat-chu/Thinkpad-X6x-X20x-keyboard-USB-Adapter/blob/main/QMK-Firmware/classic_thinkpad_kbd_usb_c_ansi.uf2) and its [`VIA layout file`](https://github.com/bulat-chu/Thinkpad-X6x-X20x-keyboard-USB-Adapter/blob/main/VIA/US_ANSI_Thinkpad-via-layout.json)
 
-To create your own keyboard layout, edit the `keymap.c` file. The keyboard matrix (row/column mapping) is provided in the `table-*.txt` files.
+To build the firmware yourself in a clean QMK, see the [firmware readme](QMK-Firmware/keyboards/classic_thinkpad_kbd_usb_c/readme.md#building).
+
+To create your own keyboard layout, edit `keymaps/jis/keymap.c` or `keymaps/ansi/keymap.c`: they hold only the key tables. The keyboard matrix (row/column mapping) is provided in the `table-*.txt` files. Matrix row 8 holds the keys outside the matrix: `[8][0]` = Fn, `[8][1]` = Power.
 
 **2. Schematics and PCB files (GERBER + EasyEDA)**
 [`Link-to-folder`](https://github.com/bulat-chu/Thinkpad-X6x-X20x-keyboard-USB-Adapter/tree/main/Scheme-PCB/Black)
@@ -54,11 +56,13 @@ To flash a new firmware (`.uf2` file):
 3. Plug the adapter into a USB port.
 4. Release the button.
 5. Copy the `.uf2` file to the `RPI-RP2` drive that appears. The firmware will be flashed automatically, and the adapter will reboot.
-6. To verify that everything works correctly, run and press any button:
+6. To check which key sends what, flash a debug build (see the [firmware readme](QMK-Firmware/keyboards/classic_thinkpad_kbd_usb_c/readme.md#debug-build)), run and press any button:
 
 ```bash
 qmk console
 ```
+
+The release firmware has no console: it would log every key press.
 
 ### 3. Direct USB cable connection
 

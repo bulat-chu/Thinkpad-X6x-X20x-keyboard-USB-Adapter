@@ -1,17 +1,63 @@
 {
   "name": "Classic_Thinkpad_Keyboard_USB-C (US ANSI)",
-  "vendorId": "0x0FEED",
+  "vendorId": "0xFEED",
   "productId": "0x6060",
   "matrix": {
-    "rows": 8,
+    "rows": 9,
     "cols": 16
   },
+  "customKeycodes": [
+    {
+      "name": "NumLock",
+      "title": "NumLock toggle (NumPad layer follows it)",
+      "shortName": "NumLk"
+    },
+    {
+      "name": "Power",
+      "title": "Power: hold > 0.5 s = KC_PWR",
+      "shortName": "Power"
+    },
+    {
+      "name": "Screen Lock",
+      "title": "XF86ScreenSaver",
+      "shortName": "Lock"
+    },
+    {
+      "name": "Battery",
+      "title": "XF86Battery",
+      "shortName": "Batt"
+    },
+    {
+      "name": "RF Kill",
+      "title": "XF86RFKill",
+      "shortName": "RFKill"
+    },
+    {
+      "name": "Display",
+      "title": "XF86Display",
+      "shortName": "Disp"
+    },
+    {
+      "name": "ThinkVantage",
+      "title": "XF86Launch1",
+      "shortName": "TVnt"
+    },
+    {
+      "name": "TrackPoint Toggle",
+      "title": "TrackPoint on/off",
+      "shortName": "TP Tog"
+    }
+  ],
   "layouts": {
     "keymap": [
       [
         {
-          "x": 1.5,
           "y": 1.25,
+          "h": 0.75
+        },
+        "8,1",
+        {
+          "x": 0.5,
           "h": 0.75
         },
         "3,8",
@@ -280,8 +326,12 @@
         },
         "5,3",
         {
-          "x": -14.25,
+          "x": -15,
           "y": 1,
+          "w": 0.75
+        },
+        "8,0",
+        {
           "w": 1.25
         },
         "1,1",
