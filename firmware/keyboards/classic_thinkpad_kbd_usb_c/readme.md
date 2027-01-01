@@ -1,4 +1,4 @@
-# Classic ThinkPad Keyboard Adapter (X6x X20x X220) — QMK Firmware
+# Classic ThinkPad Keyboard Adapter (X6x X20x) — QMK Firmware
 
 A custom keyboard adapter based on the RP2040.
 
@@ -81,9 +81,7 @@ on the Releases page, add `-e TARGET=...`:
 ```bash
 qmk compile -kb classic_thinkpad_kbd_usb_c -km jis  -e TARGET=Thinkpad-X6x-X20x-keyboard-USB-Adapter-JIS
 qmk compile -kb classic_thinkpad_kbd_usb_c -km ansi -e TARGET=Thinkpad-X6x-X20x-keyboard-USB-Adapter-ANSI
-```
-
-Ready-made files: [Releases](https://github.com/bulat-chu/Thinkpad-X6x-X20x-keyboard-USB-Adapter/releases/latest). Instead of `qmk flash` you can
+``` Instead of `qmk flash` you can
 copy it to the `RPI-RP2` drive (see the main README).
 
 After flashing a new US ANSI firmware, load `firmware/via/US_ANSI_Thinkpad-via-layout.json`

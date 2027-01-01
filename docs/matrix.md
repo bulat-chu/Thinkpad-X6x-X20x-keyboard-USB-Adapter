@@ -4,14 +4,16 @@ Physical position of every key and its place in the QMK matrix (`[row][col]`),
 as used in `firmware/keyboards/classic_thinkpad_kbd_usb_c/keymaps/*/keymap.c`.
 
 - Keys are listed row by row, left to right, as on the keyboard.
-- **Main** is the JIS label; the US ANSI keymap uses the same positions.
+- **Main** is the JIS label. The US ANSI keymap uses the same positions, except:
+  the JIS-only keys listed below are unused in ANSI, and ANSI has `\` at `[7][13]`
+  (see the table of row 4).
 - **Fn** and **NumPad** show the function printed on the ThinkPad keyboard (empty = none).
   What the firmware actually sends is defined in the keymaps and may differ.
 - Fn and Power are not part of the keyboard matrix; the firmware reports them as row 8:
   `[8][0]` = Fn (GP28), `[8][1]` = Power (GP4, the laptop power button).
 
 JP-specific keys: Hankaku/Zenkaku `[1][5]`, Muhenkan `[4][5]`, Henkan `[0][12]`,
-Katakana/Hiragana `[4][12]`, Yen `[3][13]`. ThinkVantage is `[0][8]`.
+Katakana/Hiragana `[4][12]`, Yen `[3][13]`, `]` `[5][10]`, `\` `[4][14]`. ThinkVantage is `[0][8]`.
 
 ## Row 1 — Esc, volume, ThinkVantage, PrtSc/ScrLk/Pause, Ins/Home/PgUp
 
@@ -86,6 +88,7 @@ Katakana/Hiragana `[4][12]`, Yen `[3][13]`. ThinkVantage is `[0][8]`.
 | `[3][10]` | p |  | NumPad * |
 | `[2][10]` | @ |  | NumPad Enter |
 | `[2][14]` | [ |  |  |
+| `[7][13]` | *(ANSI only: `\`)* |  |  |
 | `[5][13]` | Enter |  |  |
 
 ## Row 5 — CapsLock, ASDF

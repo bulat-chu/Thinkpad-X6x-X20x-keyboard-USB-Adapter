@@ -1,5 +1,5 @@
 // Copyright 2026 bulat-chu
-// SPDX-License-Identifier: GPL-2.0-or-later
+// SPDX-License-Identifier: GPL-3.0-or-later
 
 // US ANSI layout
 // Only the key tables live here; Fn, Power, TrackPoint, NumLock and suspend
