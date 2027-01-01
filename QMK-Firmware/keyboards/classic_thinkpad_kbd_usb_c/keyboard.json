@@ -12,21 +12,31 @@
     "processor": "RP2040",
     "bootloader": "rp2040",
 
+    "keycodes": [
+        {"key": "NUM_TOG", "label": "NumLock toggle (NumPad layer follows it)"},
+        {"key": "CK_POWER", "aliases": ["CK_PWR"], "label": "Power: hold > 0.5 s = KC_PWR"},
+        {"key": "CK_SCRSVR", "aliases": ["CK_LOCK"], "label": "Screen lock (XF86ScreenSaver)"},
+        {"key": "CK_BATT", "label": "Battery (XF86Battery)"},
+        {"key": "CK_RFKILL", "aliases": ["CK_RFK"], "label": "Radio on/off (XF86RFKill)"},
+        {"key": "CK_DISP", "label": "Display switch (XF86Display)"},
+        {"key": "CK_LNCH1", "aliases": ["CK_TVNT"], "label": "ThinkVantage (XF86Launch1)"},
+        {"key": "CK_TPDTOG", "aliases": ["CK_TPTG"], "label": "TrackPoint on/off"}
+    ],
+
     "features": {
         "bootmagic": true,
         "mousekey": true,
-        "extrakey": true,
-        "console": true,
-        "command": false
+        "extrakey": true
     },
 
     "matrix_pins": {
-        "rows": ["GP0", "GP1", "GP2", "GP3", "GP5", "GP6", "GP7", "GP8"],
-        "cols": ["GP12", "GP13", "GP14", "GP15", "GP16", "GP17", "GP18", "GP19",
-                 "GP20", "GP21", "GP22", "GP23", "GP24", "GP25", "GP26", "GP27"]
+        "custom_lite": true
     },
 
-    "diode_direction": "COL2ROW",
+    "matrix_size": {
+        "rows": 9,
+        "cols": 16
+    },
 
     "indicators": {
         "caps_lock": "GP9",
@@ -179,6 +189,9 @@
                 {"matrix": [7, 13], "x": 13, "y": 7},
                 {"matrix": [7, 14], "x": 14, "y": 7},
                 {"matrix": [7, 15], "x": 15, "y": 7},
+
+                {"matrix": [8, 0],  "x": 0,  "y": 8},
+                {"matrix": [8, 1],  "x": 1,  "y": 8}
             ]
         }
     }
