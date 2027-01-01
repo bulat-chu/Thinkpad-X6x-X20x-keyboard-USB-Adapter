@@ -1,4 +1,4 @@
-# Classic ThinkPad Keyboard Adapter (X6x X20x X220) — QMK Firmware
+# Classic ThinkPad Keyboard Adapter (X6x X20x) — QMK Firmware
 
 A custom keyboard adapter based on the RP2040.
 
@@ -81,14 +81,24 @@ on the Releases page, add `-e TARGET=...`:
 ```bash
 qmk compile -kb classic_thinkpad_kbd_usb_c -km jis  -e TARGET=Thinkpad-X6x-X20x-keyboard-USB-Adapter-JIS
 qmk compile -kb classic_thinkpad_kbd_usb_c -km ansi -e TARGET=Thinkpad-X6x-X20x-keyboard-USB-Adapter-ANSI
-```
-
-Ready-made files: [Releases](https://github.com/bulat-chu/Thinkpad-X6x-X20x-keyboard-USB-Adapter/releases/latest). Instead of `qmk flash` you can
+``` Instead of `qmk flash` you can
 copy it to the `RPI-RP2` drive (see the main README).
 
 After flashing a new US ANSI firmware, load `firmware/via/US_ANSI_Thinkpad-via-layout.json`
 in VIA again (Settings → Show Design tab, then Design → Load). VIA key
 remaps are reset when the firmware layout changes.
+
+Notes on VIA:
+
+- The VIA file uses `"vendorId": "0x0FEED"` on purpose. VIA refuses the
+  placeholder ID `0xFEED` by name, while `0x0FEED` is parsed as the same
+  number, so the file still matches the firmware. Do not "fix" it to `0xFEED`.
+- VIA keeps the keymap in EEPROM and resets it only when the firmware build
+  *date* changes. After flashing a firmware built on the same day as the
+  previous one, the old keymap stays. To reset the EEPROM, hold the key at
+  matrix `[0][0]` (Left Alt) while plugging the adapter in (Bootmagic); the
+  adapter then also enters the bootloader (`RPI-RP2` drive), so unplug it and
+  plug it in again.
 
 ### Debug build
 

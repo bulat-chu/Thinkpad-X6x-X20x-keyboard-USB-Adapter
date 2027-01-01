@@ -1,5 +1,5 @@
 // Copyright 2026 bulat-chu
-// SPDX-License-Identifier: GPL-2.0-or-later
+// SPDX-License-Identifier: GPL-3.0-or-later
 
 /*
  * Custom "lite" matrix for the ThinkPad X6x/X20x keyboard adapter.
