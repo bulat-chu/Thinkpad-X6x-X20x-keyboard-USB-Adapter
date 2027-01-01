@@ -27,7 +27,7 @@ To create your own keyboard layout, edit `keymaps/jis/keymap.c` or `keymaps/ansi
 | Folder | Contents |
 |--------|----------|
 | [`firmware/keyboards/`](firmware/keyboards) | QMK keyboard folder, copied into `qmk_firmware/keyboards/` |
-| [`firmware/via/`](firmware/via) | VIA layout file for the US ANSI firmware |
+| [`firmware/via/`](firmware/via) | VIA layout files for the JIS and US ANSI firmware |
 | [`hardware/`](hardware) | Schematics, BOM and Gerber files of each PCB revision |
 | [`docs/`](docs) | Pin mapping, key matrix, photos |
 | [`host/linux/`](host/linux) | hwdb file for Linux |
