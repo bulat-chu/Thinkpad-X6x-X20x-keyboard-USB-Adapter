@@ -39,7 +39,7 @@ Katakana/Hiragana `[4][12]`, Yen `[3][13]`. ThinkVantage is `[0][8]`.
 | `[0][9]` | F4 | Sleep |  |
 | `[0][13]` | F5 | Airplane Mode on/off |  |
 | `[0][14]` | F6 |  |  |
-| `[2][12]` | F7 | Display managment |  |
+| `[2][12]` | F7 | Display management |  |
 | `[1][12]` | F8 | TrackPoint/touchpad |  |
 | `[1][13]` | F9 | Media Eject |  |
 | `[6][13]` | F10 |  |  |
