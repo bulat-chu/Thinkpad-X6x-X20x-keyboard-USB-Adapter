@@ -1,0 +1,5 @@
+# Local QMK build output
+*.uf2
+*.hex
+*.bin
+.build/
