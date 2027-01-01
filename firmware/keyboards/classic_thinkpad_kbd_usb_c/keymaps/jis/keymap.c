@@ -16,7 +16,7 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
     // Layer 0 — main JP
     [0] = {
     //       0           1           2           3           4           5           6           7           8           9           10          11          12          13          14          15
-    /* 0 */ {KC_LALT,    KC_NO,      KC_UP,      KC_NO,      KC_NO,      KC_ESC,     KC_NO,      KC_NO,      KC_NO,      KC_F4,      KC_QUOT,    KC_G,       JP_HENK,    KC_F5,      KC_F6,      KC_H    },
+    /* 0 */ {KC_LALT,    KC_NO,      KC_UP,      KC_NO,      KC_NO,      KC_ESC,     KC_NO,      KC_NO,      CK_LNCH1,   KC_F4,      KC_QUOT,    KC_G,       JP_HENK,    KC_F5,      KC_F6,      KC_H    },
     /* 1 */ {KC_NO,      KC_LCTL,    KC_HOME,    KC_NO,      KC_PGUP,    JP_ZKHK,    KC_INS,     KC_F1,      KC_DEL,     KC_F2,      KC_MINS,    KC_5,       KC_F8,      KC_F9,      JP_CIRC,    KC_6    },
     /* 2 */ {KC_NO,      KC_NO,      KC_NO,      KC_LSFT,    KC_NO,      KC_TAB,     KC_LGUI,    KC_CAPS,    KC_VOLD,    KC_F3,      JP_AT,      KC_T,       KC_F7,      KC_BSPC,    JP_LBRC,    KC_Y    },
     /* 3 */ {KC_SCRL,    KC_NO,      KC_NO,      KC_NO,      KC_LGUI,    KC_Q,       KC_NO,      KC_W,       KC_VOLU,    KC_E,       KC_P,       KC_R,       KC_O,       JP_YEN,     KC_I,       KC_U    },

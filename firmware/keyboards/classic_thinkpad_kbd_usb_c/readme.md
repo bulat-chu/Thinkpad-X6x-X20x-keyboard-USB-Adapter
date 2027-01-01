@@ -88,6 +88,18 @@ After flashing a new US ANSI firmware, load `firmware/via/US_ANSI_Thinkpad-via-l
 in VIA again (Settings → Show Design tab, then Design → Load). VIA key
 remaps are reset when the firmware layout changes.
 
+Notes on VIA:
+
+- The VIA file uses `"vendorId": "0x0FEED"` on purpose. VIA refuses the
+  placeholder ID `0xFEED` by name, while `0x0FEED` is parsed as the same
+  number, so the file still matches the firmware. Do not "fix" it to `0xFEED`.
+- VIA keeps the keymap in EEPROM and resets it only when the firmware build
+  *date* changes. After flashing a firmware built on the same day as the
+  previous one, the old keymap stays. To reset the EEPROM, hold the key at
+  matrix `[0][0]` (Left Alt) while plugging the adapter in (Bootmagic); the
+  adapter then also enters the bootloader (`RPI-RP2` drive), so unplug it and
+  plug it in again.
+
 ### Debug build
 
 The default build has no HID console. To see key presses and TrackPoint

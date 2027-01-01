@@ -1,6 +1,6 @@
 {
   "name": "Classic_Thinkpad_Keyboard_USB-C (US ANSI)",
-  "vendorId": "0xFEED",
+  "vendorId": "0x0FEED",
   "productId": "0x6060",
   "matrix": {
     "rows": 9,
@@ -77,7 +77,13 @@
         },
         "5,8",
         {
-          "x": -6,
+          "x": 0.25,
+          "w": 1.25,
+          "h": 0.25
+        },
+        "0,8",
+        {
+          "x": -7.5,
           "y": 0.125,
           "w": 0.875,
           "h": 0.5
